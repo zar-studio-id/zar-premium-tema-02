@@ -1091,17 +1091,15 @@ body.locked { overflow: hidden; height: 100svh; }
 .nav-grid a[hidden] { display: none; }
 .nav-grid a:active { background: var(--gold-soft); transform: scale(0.97); }
 
-/* Extra layer watermark bayangan batik kawung khusus Tema 02 */
-.band::after {
+/* Watermark bayangan batik kawung HANYA di 2 halaman (#quoteSection & #eventsSection) agar tidak ramai */
+#quoteSection::after,
+#eventsSection::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.5;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%238a5e2d' stroke-opacity='0.13' stroke-width='1'%3E%3Cellipse cx='28' cy='14' rx='8' ry='14'/%3E%3Cellipse cx='28' cy='42' rx='8' ry='14'/%3E%3Cellipse cx='14' cy='28' rx='14' ry='8'/%3E%3Cellipse cx='42' cy='28' rx='14' ry='8'/%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23c49a47' fill-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.45;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ecd9ad' stroke-opacity='0.16' stroke-width='1'%3E%3Cellipse cx='28' cy='14' rx='8' ry='14'/%3E%3Cellipse cx='28' cy='42' rx='8' ry='14'/%3E%3Cellipse cx='14' cy='28' rx='14' ry='8'/%3E%3Cellipse cx='42' cy='28' rx='14' ry='8'/%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23e8c468' fill-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E");
   background-size: 56px 56px;
-}
-.band-dark::after {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ecd9ad' stroke-opacity='0.14' stroke-width='1'%3E%3Cellipse cx='28' cy='14' rx='8' ry='14'/%3E%3Cellipse cx='28' cy='42' rx='8' ry='14'/%3E%3Cellipse cx='14' cy='28' rx='14' ry='8'/%3E%3Cellipse cx='42' cy='28' rx='14' ry='8'/%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23e8c468' fill-opacity='0.2'/%3E%3C/g%3E%3C/svg%3E");
 }
