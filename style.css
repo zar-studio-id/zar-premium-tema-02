@@ -726,3 +726,149 @@ body.locked { overflow: hidden; height: 100svh; }
 .hero-stage.offscreen .btn-shimmer::after {
   animation-play-state: paused !important;
 }
+
+
+/* ===== SIGNATURE TEMA 02: MOTIF BATIK KAWUNG, BINGKAI UKIR JAWA, KUNANG-KUNANG & MELATI ===== */
+.gate {
+  background-color: #efe3cc;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%239b7438' stroke-opacity='0.16' stroke-width='1'%3E%3Cellipse cx='28' cy='14' rx='8' ry='14'/%3E%3Cellipse cx='28' cy='42' rx='8' ry='14'/%3E%3Cellipse cx='14' cy='28' rx='14' ry='8'/%3E%3Cellipse cx='42' cy='28' rx='14' ry='8'/%3E%3Ccircle cx='28' cy='28' r='3' fill='%23b5893f' fill-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #f8f1e4 0%, #eadac0 56%, #d9c39f 100%);
+  background-size: 56px 56px, 100% 100%;
+}
+
+.cover-card.jawa-frame {
+  border-radius: 14px;
+  border: 2px solid rgba(196,154,71,0.85);
+  box-shadow: inset 0 0 0 5px #fffbf2, inset 0 0 0 6.5px rgba(138,94,45,0.45), 0 22px 54px rgba(47,30,17,0.22);
+  padding: 32px 28px 30px;
+}
+.j-corner {
+  position: absolute; width: 16px; height: 16px;
+  border: 2px solid #9b7438; pointer-events: none;
+}
+.jc-tl { top: 8px; left: 8px; border-right: none; border-bottom: none; }
+.jc-tr { top: 8px; right: 8px; border-left: none; border-bottom: none; }
+.jc-bl { bottom: 8px; left: 8px; border-right: none; border-top: none; }
+.jc-br { bottom: 8px; right: 8px; border-left: none; border-top: none; }
+.j-crest {
+  position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
+  background: #fffbf2; color: #9b7438; font-size: 13px; padding: 0 8px;
+}
+
+/* Bingkai foto sampul berlekuk keraton Jawa */
+.cover-oval {
+  border-radius: 90px 90px 10px 10px;
+  border: 2px solid #b5893f;
+  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.4), 0 18px 38px rgba(47,30,17,0.22);
+}
+.cover-oval img, .oval-glow { border-radius: 84px 84px 6px 6px; }
+
+/* Ornamen puncak Gunungan di Hero */
+.arch-crest-diamond {
+  fill: #c49a47; opacity: 0; transition: opacity 1s ease 5.6s;
+}
+.arch-crest-dot {
+  fill: #9b7438; opacity: 0; transition: opacity 1s ease 5.5s;
+}
+.hero-stage.play .arch-crest-diamond,
+.hero-stage.play .arch-crest-dot { opacity: 1; }
+
+/* Bingkai foto mempelai & quote khas Jawa */
+.oval-portrait {
+  border-radius: 96px 96px 12px 12px;
+  border: 2px solid #b5893f;
+  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.42), 0 18px 38px rgba(47,30,17,0.18);
+}
+.oval-portrait img { border-radius: 90px 90px 8px 8px; }
+
+.frame-photo {
+  border-radius: 10px;
+  border: 2px solid #d4b26a;
+  padding: 5px;
+  background: rgba(47,30,17,0.35);
+  box-shadow: inset 0 0 0 1px rgba(236,217,173,0.45), 0 20px 44px rgba(0,0,0,0.3);
+}
+.frame-photo img { border-radius: 6px; }
+
+/* Kartu acara berbingkai ukir gebyok ganda */
+.ev-arch {
+  border-radius: 22px;
+  border: 2px solid #b5893f;
+  background-color: var(--paper);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M20 0 L40 20 L20 40 L0 20 Z' fill='none' stroke='%23b5893f' stroke-opacity='0.08' stroke-width='1'/%3E%3C/svg%3E");
+  box-shadow: inset 0 0 0 5px #fffbf2, inset 0 0 0 6.5px rgba(110,76,47,0.45), 0 20px 44px rgba(0,0,0,0.28);
+  padding: 40px 22px 30px;
+}
+.ev-arch::before {
+  inset: 10px; border-radius: 12px; border: 1px dashed rgba(181,137,63,0.45);
+}
+
+/* Galeri 10 bingkai motif ukir bevel ganda */
+.g-frame {
+  border: 2px solid #b5893f;
+  padding: 7px;
+  background: #fffbf2;
+  box-shadow: inset 0 0 0 1px rgba(110,76,47,0.32), 0 12px 26px rgba(47,30,17,0.16);
+}
+.g-frame.arch { border-radius: 64px 64px 6px 6px; }
+.g-frame.arch img { border-radius: 56px 56px 4px 4px; }
+.g-frame.oval { border-radius: 14px; outline: 1px solid rgba(110,76,47,0.28); outline-offset: -5px; }
+.g-frame.oval img { border-radius: 9px; }
+.g-frame.rect { border-radius: 6px; }
+.g-frame.rect img { border-radius: 3px; }
+
+.arch-closing-photo {
+  border-radius: 96px 96px 10px 10px;
+  border: 2px solid #b5893f;
+  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.4), 0 18px 36px rgba(47,30,17,0.2);
+}
+.arch-closing-photo img { border-radius: 90px 90px 6px 6px; }
+
+/* ===== ANIMASI KHAS TEMA 02: KUNANG-KUNANG EMAS & KUNTUM MELATI ===== */
+.firefly {
+  position: absolute;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #ffe699;
+  box-shadow: 0 0 8px 3px rgba(244, 198, 92, 0.72);
+  animation: fireflyDrift 7s ease-in-out infinite;
+}
+.ff1 { left: 16%; top: 34%; animation-delay: 0.4s; }
+.ff2 { right: 18%; top: 28%; animation-delay: 2.1s; }
+.ff3 { left: 72%; bottom: 26%; animation-delay: 3.8s; }
+.ff-h1 { left: 14%; top: 52%; animation-delay: 0.2s; }
+.ff-h2 { left: 28%; top: 32%; animation-delay: 1.8s; }
+.ff-h3 { right: 20%; top: 40%; animation-delay: 3.2s; }
+.ff-h4 { right: 32%; bottom: 24%; animation-delay: 4.5s; }
+.ff-h5 { left: 52%; bottom: 18%; animation-delay: 2.6s; }
+
+/* Kuntum Melati Putih 5 kelopak (SVG mini data URI) */
+.melati {
+  position: absolute;
+  width: 14px; height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23fffdf5' stroke='%23d4b26a' stroke-width='0.7'%3E%3Ccircle cx='12' cy='6' r='3.5'/%3E%3Ccircle cx='17.7' cy='10.2' r='3.5'/%3E%3Ccircle cx='15.5' cy='16.8' r='3.5'/%3E%3Ccircle cx='8.5' cy='16.8' r='3.5'/%3E%3Ccircle cx='6.3' cy='10.2' r='3.5'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%23e8c468'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  animation: melatiFloat 12s ease-in-out infinite;
+}
+.cm1 { left: 12%; bottom: 20%; animation-delay: 0s; }
+.cm2 { right: 14%; bottom: 14%; animation-delay: 3s; }
+.cm3 { left: 48%; top: 14%; animation-delay: 1.5s; transform: scale(0.85); }
+.mp1 { left: 10%; bottom: 12%; }
+.mp2 { left: 26%; bottom: 22%; animation-delay: 2.2s; transform: scale(0.8); }
+.mp3 { left: 44%; bottom: 8%; animation-delay: 4.1s; }
+.mp4 { left: 64%; bottom: 18%; animation-delay: 1.3s; transform: scale(0.9); }
+.mp5 { left: 82%; bottom: 14%; animation-delay: 5.0s; }
+.mp6 { right: 16%; top: 22%; animation-delay: 3.4s; transform: scale(0.75); }
+
+@keyframes fireflyDrift {
+  0%, 100% { transform: translate(0, 0) scale(0.7); opacity: 0.15; }
+  35% { transform: translate(12px, -22px) scale(1.15); opacity: 0.95; }
+  65% { transform: translate(-8px, -40px) scale(0.9); opacity: 0.45; }
+}
+@keyframes melatiFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.35; }
+  50% { transform: translateY(-58px) rotate(110deg); opacity: 0.95; }
+}
