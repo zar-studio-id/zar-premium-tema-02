@@ -1,14 +1,14 @@
 :root {
-  --sage: #6e4c2f;
-  --sage-dark: #4a311d;
-  --sage-deep: #2f1e11;
-  --cream: #faf5eb;
-  --linen: #f0e6d4;
-  --paper: #fffbf2;
-  --gold: #c49a47;
-  --gold-soft: #ecd9ad;
-  --ink: #2e2015;
-  --muted: #735d49;
+  --sage: #4d5e45;
+  --sage-dark: #2c3827;
+  --sage-deep: #1f281c;
+  --cream: #f7f3eb;
+  --linen: #ede7db;
+  --paper: #fffdf8;
+  --gold: #c1a163;
+  --gold-soft: #e6d5b2;
+  --ink: #272d23;
+  --muted: #656e5f;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-soft: cubic-bezier(0.25, 0.85, 0.32, 1);
   --serif: "Cormorant Garamond", Georgia, serif;
@@ -17,7 +17,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-html, body { background: #e4d8c5; color: var(--ink); font-family: var(--sans); scroll-behavior: smooth; }
+html, body { background: #dfd9cd; color: var(--ink); font-family: var(--sans); scroll-behavior: smooth; }
 body.locked { overflow: hidden; height: 100svh; }
 
 .shell {
@@ -52,7 +52,7 @@ body.locked { overflow: hidden; height: 100svh; }
   width: 51.5%;
   z-index: 1;
   overflow: hidden;
-  background: linear-gradient(180deg, #f8f1e4 0%, #ece0ca 56%, #ddccb0 100%);
+  background: linear-gradient(180deg, #f3f1ea 0%, #e9e3d5 56%, #ddd6c4 100%);
   transition: transform 2.3s var(--ease);
 }
 .gate-left { left: 0; border-right: 1px solid rgba(193,161,99,0.22); }
@@ -222,7 +222,7 @@ body.locked { overflow: hidden; height: 100svh; }
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #f1e6d2 0%, #faf3e5 48%, #dcc8a8 100%);
+  background: linear-gradient(180deg, #dce3d4 0%, #eff1e8 48%, #c9d4be 100%);
 }
 
 /* Wrapper khusus parallax scroll agar tidak menimpa animasi CSS keyframe pada .layer */
@@ -426,10 +426,10 @@ body.locked { overflow: hidden; height: 100svh; }
 /* ===== BANDS DENGAN BACKGROUND BAYANGAN & DEKORASI 2.5D TIAP HALAMAN ===== */
 .band { padding: 68px 22px; text-align: center; position: relative; overflow: hidden; }
 .full-page { min-height: 88svh; display: flex; align-items: center; justify-content: center; }
-.band-dark { background: linear-gradient(180deg, #5d3e24 0%, var(--sage-dark) 52%, var(--sage-deep) 100%); color: #fffaf0; }
-.band-cream { background: linear-gradient(180deg, #fcf8f0 0%, var(--cream) 100%); }
-.band-linen { background: linear-gradient(180deg, #f4ebda 0%, var(--linen) 100%); }
-.band-closing { background: linear-gradient(180deg, #f5ecdc 0%, #e4d3b6 100%); }
+.band-dark { background: linear-gradient(180deg, #3c4d35 0%, var(--sage-dark) 52%, var(--sage-deep) 100%); color: #fffaf0; }
+.band-cream { background: linear-gradient(180deg, #f8f5ee 0%, var(--cream) 100%); }
+.band-linen { background: linear-gradient(180deg, #efeae0 0%, var(--linen) 100%); }
+.band-closing { background: linear-gradient(180deg, #eef0e8 0%, #d8e0cf 100%); }
 
 .band-inner { position: relative; z-index: 4; width: 100%; }
 
@@ -525,7 +525,7 @@ body.locked { overflow: hidden; height: 100svh; }
 .script-name { font-family: var(--script); font-size: 44px; font-weight: 400; color: var(--gold); line-height: 1.1; }
 .full-name { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--sage-dark); margin: 4px 0; }
 .parents { font-size: 12.5px; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
-.ig-badge { display: inline-block; font-size: 11px; color: var(--sage-dark); padding: 5px 14px; border-radius: 99px; background: rgba(242,231,210,0.95); border: 1px solid rgba(77,94,69,0.16); }
+.ig-badge { display: inline-block; font-size: 11px; color: var(--sage-dark); padding: 5px 14px; border-radius: 99px; background: rgba(227,232,220,0.92); border: 1px solid rgba(77,94,69,0.16); }
 .amp { font-family: var(--script); font-size: 52px; color: var(--gold); margin-bottom: 4px; }
 
 .cd-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 18px; }
@@ -595,7 +595,7 @@ body.locked { overflow: hidden; height: 100svh; }
 .gift-drawer.open { max-height: 700px; margin-top: 18px; }
 .gift-card { background: var(--paper); color: var(--ink); border-radius: 14px; padding: 15px; margin-bottom: 10px; text-align: left; box-shadow: 0 10px 24px rgba(0,0,0,0.12); }
 .gc-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-.copy-btn { background: #f0e3cb; color: var(--sage-dark); border: none; border-radius: 8px; padding: 5px 12px; font-size: 11px; font-weight: 600; cursor: pointer; }
+.copy-btn { background: #e3e8dc; color: var(--sage-dark); border: none; border-radius: 8px; padding: 5px 12px; font-size: 11px; font-weight: 600; cursor: pointer; }
 
 .stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0 16px; }
 .stat { border-radius: 14px; padding: 12px; }
@@ -605,11 +605,11 @@ body.locked { overflow: hidden; height: 100svh; }
 .stat span { font-size: 11px; }
 
 .w-form { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
-.w-form input, .w-form textarea, .w-form select { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #d8c7ad; background: var(--paper); font-family: inherit; font-size: 13px; }
+.w-form input, .w-form textarea, .w-form select { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #d2d7cc; background: var(--paper); font-family: inherit; font-size: 13px; }
 .w-list { text-align: left; max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
-.w-item { background: var(--paper); border: 1px solid #e7dac3; border-radius: 12px; padding: 12px; }
+.w-item { background: var(--paper); border: 1px solid #e1e5dc; border-radius: 12px; padding: 12px; }
 .w-top { display: flex; justify-content: space-between; margin-bottom: 4px; font-size: 12.5px; }
-.w-badge { font-size: 10px; padding: 2px 8px; border-radius: 99px; background: #f0e3cb; color: var(--sage-dark); }
+.w-badge { font-size: 10px; padding: 2px 8px; border-radius: 99px; background: #e5eadf; color: var(--sage-dark); }
 .w-item p { font-size: 12px; color: var(--muted); line-height: 1.5; }
 .w-item small { font-size: 10px; color: #8c9485; }
 
@@ -726,272 +726,211 @@ body.locked { overflow: hidden; height: 100svh; }
 .hero-stage.offscreen .btn-shimmer::after {
   animation-play-state: paused !important;
 }
-
-
-/* ===== SIGNATURE TEMA 02: MOTIF BATIK KAWUNG, BINGKAI UKIR JAWA, KUNANG-KUNANG & MELATI ===== */
+/* ===== SIGNATURE TEMA 01: ORGANIC ARCH BOTANICAL (BEDA TOTAL DARI KOTAK UKIR TEMA-02) ===== */
 .gate {
-  background-color: #efe3cc;
+  background-color: #ecf0e6;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%239b7438' stroke-opacity='0.16' stroke-width='1'%3E%3Cellipse cx='28' cy='14' rx='8' ry='14'/%3E%3Cellipse cx='28' cy='42' rx='8' ry='14'/%3E%3Cellipse cx='14' cy='28' rx='14' ry='8'/%3E%3Cellipse cx='42' cy='28' rx='14' ry='8'/%3E%3Ccircle cx='28' cy='28' r='3' fill='%23b5893f' fill-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(180deg, #f8f1e4 0%, #eadac0 56%, #d9c39f 100%);
-  background-size: 56px 56px, 100% 100%;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%234d5e45' stroke-opacity='0.14' stroke-width='1.3'%3E%3Cpath d='M0,42 C20,18 64,66 84,42'/%3E%3Cellipse cx='24' cy='31' rx='8' ry='4' transform='rotate(-28 24 31)' fill='%234d5e45' fill-opacity='0.06'/%3E%3Cellipse cx='60' cy='53' rx='8' ry='4' transform='rotate(-28 60 53)' fill='%23c1a163' fill-opacity='0.09'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #f4f6f0 0%, #e5ebde 56%, #d4deca 100%);
+  background-size: 84px 84px, 100% 100%;
 }
 
-.cover-card.jawa-frame {
-  border-radius: 14px;
-  border: 2px solid rgba(196,154,71,0.85);
-  box-shadow: inset 0 0 0 5px #fffbf2, inset 0 0 0 6.5px rgba(138,94,45,0.45), 0 22px 54px rgba(47,30,17,0.22);
-  padding: 32px 28px 30px;
+/* Sampul berbentuk kubah bulat penuh (bukan kotak persegi) */
+.cover-card.bot-frame {
+  border-radius: 200px 200px 30px 30px;
+  border: 2px solid #4d5e45;
+  padding: 46px 26px 32px;
+  background-color: rgba(255,253,248,0.95);
+  box-shadow:
+    inset 0 0 0 6px #fffdf8,
+    inset 0 0 0 7.5px rgba(193,161,99,0.78),
+    0 24px 54px rgba(44,56,39,0.2);
 }
-.j-corner {
-  position: absolute; width: 16px; height: 16px;
-  border: 2px solid #9b7438; pointer-events: none;
-}
-.jc-tl { top: 8px; left: 8px; border-right: none; border-bottom: none; }
-.jc-tr { top: 8px; right: 8px; border-left: none; border-bottom: none; }
-.jc-bl { bottom: 8px; left: 8px; border-right: none; border-top: none; }
-.jc-br { bottom: 8px; right: 8px; border-left: none; border-top: none; }
-.j-crest {
-  position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
-  background: #fffbf2; color: #9b7438; font-size: 13px; padding: 0 8px;
+.b-crest {
+  position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+  background: #fffdf8; color: #4d5e45; font-size: 20px; padding: 0 10px; line-height: 1;
+  border-radius: 99px; border: 1px solid rgba(193,161,99,0.65);
 }
 
-/* Bingkai foto sampul berlekuk keraton Jawa */
+/* Foto oval sampul dengan pita renda daun botanical sage–emas */
 .cover-oval {
-  border-radius: 90px 90px 10px 10px;
-  border: 2px solid #b5893f;
-  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.4), 0 18px 38px rgba(47,30,17,0.22);
-}
-.cover-oval img, .oval-glow { border-radius: 84px 84px 6px 6px; }
-
-/* Ornamen puncak Gunungan di Hero */
-.arch-crest-diamond {
-  fill: #c49a47; opacity: 0; transition: opacity 1s ease 5.6s;
-}
-.arch-crest-dot {
-  fill: #9b7438; opacity: 0; transition: opacity 1s ease 5.5s;
-}
-.hero-stage.play .arch-crest-diamond,
-.hero-stage.play .arch-crest-dot { opacity: 1; }
-
-/* Bingkai foto mempelai & quote khas Jawa */
-.oval-portrait {
-  border-radius: 96px 96px 12px 12px;
-  border: 2px solid #b5893f;
-  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.42), 0 18px 38px rgba(47,30,17,0.18);
-}
-.oval-portrait img { border-radius: 90px 90px 8px 8px; }
-
-.frame-photo {
-  border-radius: 10px;
-  border: 2px solid #d4b26a;
-  padding: 5px;
-  background: rgba(47,30,17,0.35);
-  box-shadow: inset 0 0 0 1px rgba(236,217,173,0.45), 0 20px 44px rgba(0,0,0,0.3);
-}
-.frame-photo img { border-radius: 6px; }
-
-/* Kartu acara berbingkai ukir gebyok ganda */
-.ev-arch {
-  border-radius: 22px;
-  border: 2px solid #b5893f;
-  background-color: var(--paper);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M20 0 L40 20 L20 40 L0 20 Z' fill='none' stroke='%23b5893f' stroke-opacity='0.08' stroke-width='1'/%3E%3C/svg%3E");
-  box-shadow: inset 0 0 0 5px #fffbf2, inset 0 0 0 6.5px rgba(110,76,47,0.45), 0 20px 44px rgba(0,0,0,0.28);
-  padding: 40px 22px 30px;
-}
-.ev-arch::before {
-  inset: 10px; border-radius: 12px; border: 1px dashed rgba(181,137,63,0.45);
+  border-radius: 999px;
+  padding: 9px;
+  border: 1.5px solid #4d5e45;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e8ede2'/%3E%3Cpath d='M12,2 C16,7 16,17 12,22 C8,17 8,7 12,2 Z' fill='%234d5e45' fill-opacity='0.24'/%3E%3Cpath d='M2,12 C7,8 17,8 22,12 C17,16 7,16 2,12 Z' fill='%23c1a163' fill-opacity='0.34'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%234d5e45' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-size: 18px 18px;
+  box-shadow: inset 0 0 0 2px #fffdf8, 0 18px 38px rgba(44,56,39,0.18);
 }
 
-/* Galeri 10 bingkai motif ukir bevel ganda */
-.g-frame {
-  border: 2px solid #b5893f;
-  padding: 7px;
-  background: #fffbf2;
-  box-shadow: inset 0 0 0 1px rgba(110,76,47,0.32), 0 12px 26px rgba(47,30,17,0.16);
-}
-.g-frame.arch { border-radius: 64px 64px 6px 6px; }
-.g-frame.arch img { border-radius: 56px 56px 4px 4px; }
-.g-frame.oval { border-radius: 14px; outline: 1px solid rgba(110,76,47,0.28); outline-offset: -5px; }
-.g-frame.oval img { border-radius: 9px; }
-.g-frame.rect { border-radius: 6px; }
-.g-frame.rect img { border-radius: 3px; }
-
-.arch-closing-photo {
-  border-radius: 96px 96px 10px 10px;
-  border: 2px solid #b5893f;
-  box-shadow: inset 0 0 0 3px #fffbf2, inset 0 0 0 4.5px rgba(110,76,47,0.4), 0 18px 36px rgba(47,30,17,0.2);
-}
-.arch-closing-photo img { border-radius: 90px 90px 6px 6px; }
-
-/* ===== ANIMASI KHAS TEMA 02: KUNANG-KUNANG EMAS & KUNTUM MELATI ===== */
-.firefly {
-  position: absolute;
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: #ffe699;
-  box-shadow: 0 0 8px 3px rgba(244, 198, 92, 0.72);
-  animation: fireflyDrift 7s ease-in-out infinite;
-}
-.ff1 { left: 16%; top: 34%; animation-delay: 0.4s; }
-.ff2 { right: 18%; top: 28%; animation-delay: 2.1s; }
-.ff3 { left: 72%; bottom: 26%; animation-delay: 3.8s; }
-.ff-h1 { left: 14%; top: 52%; animation-delay: 0.2s; }
-.ff-h2 { left: 28%; top: 32%; animation-delay: 1.8s; }
-.ff-h3 { right: 20%; top: 40%; animation-delay: 3.2s; }
-.ff-h4 { right: 32%; bottom: 24%; animation-delay: 4.5s; }
-.ff-h5 { left: 52%; bottom: 18%; animation-delay: 2.6s; }
-
-/* Kuntum Melati Putih 5 kelopak (SVG mini data URI) */
-.melati {
-  position: absolute;
-  width: 14px; height: 14px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23fffdf5' stroke='%23d4b26a' stroke-width='0.7'%3E%3Ccircle cx='12' cy='6' r='3.5'/%3E%3Ccircle cx='17.7' cy='10.2' r='3.5'/%3E%3Ccircle cx='15.5' cy='16.8' r='3.5'/%3E%3Ccircle cx='8.5' cy='16.8' r='3.5'/%3E%3Ccircle cx='6.3' cy='10.2' r='3.5'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%23e8c468'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: contain;
-  background-repeat: no-repeat;
-  animation: melatiFloat 12s ease-in-out infinite;
-}
-.cm1 { left: 12%; bottom: 20%; animation-delay: 0s; }
-.cm2 { right: 14%; bottom: 14%; animation-delay: 3s; }
-.cm3 { left: 48%; top: 14%; animation-delay: 1.5s; transform: scale(0.85); }
-.mp1 { left: 10%; bottom: 12%; }
-.mp2 { left: 26%; bottom: 22%; animation-delay: 2.2s; transform: scale(0.8); }
-.mp3 { left: 44%; bottom: 8%; animation-delay: 4.1s; }
-.mp4 { left: 64%; bottom: 18%; animation-delay: 1.3s; transform: scale(0.9); }
-.mp5 { left: 82%; bottom: 14%; animation-delay: 5.0s; }
-.mp6 { right: 16%; top: 22%; animation-delay: 3.4s; transform: scale(0.75); }
-
-@keyframes fireflyDrift {
-  0%, 100% { transform: translate(0, 0) scale(0.7); opacity: 0.15; }
-  35% { transform: translate(12px, -22px) scale(1.15); opacity: 0.95; }
-  65% { transform: translate(-8px, -40px) scale(0.9); opacity: 0.45; }
-}
-@keyframes melatiFloat {
-  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.35; }
-  50% { transform: translateY(-58px) rotate(110deg); opacity: 0.95; }
-}
-
-
-/* ===== BORDER BERMOTIF UKIR JAWA (TIDAK POLOS) DI SEMUA BINGKAI ===== */
-/* 1. Sampul */
-.cover-card.jawa-frame {
-  border: 12px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  border-radius: 0;
-  background-color: #fffbf2;
-  padding: 26px 22px 24px;
-  box-shadow: 0 24px 56px rgba(47,30,17,0.28);
-}
-.cover-oval {
-  padding: 8px;
-  border: 1.5px solid #c49a47;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18'%3E%3Crect width='18' height='18' fill='%236e4c2f'/%3E%3Cg fill='none' stroke='%23e8c468' stroke-width='0.9'%3E%3Cpolygon points='9,1 17,9 9,17 1,9'/%3E%3Ccircle cx='9' cy='9' r='2.3' fill='%23c49a47' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 14px 14px;
-  box-shadow: inset 0 0 0 2px #fffbf2, 0 18px 38px rgba(47,30,17,0.24);
-}
-
-/* 2. Bingkai teks Opening Gunungan (untaian manik ukir emas di antara garis ganda) */
+/* Untaian kuncup emas pada lengkung ganda Opening Hero */
 .arch-motif-beads {
-  fill: none;
-  stroke: #d8b25d;
-  stroke-width: 3.2;
-  stroke-linecap: round;
-  stroke-dasharray: 1 9;
-  opacity: 0;
-  transition: opacity 1.1s ease 5.4s;
+  fill: none; stroke: #d4b46f; stroke-width: 2.8; stroke-linecap: round;
+  stroke-dasharray: 1 9; opacity: 0; transition: opacity 1.1s ease 5.4s;
 }
-.hero-stage.play .arch-motif-beads {
-  opacity: 0.95;
-}
+.hero-stage.play .arch-motif-beads { opacity: 0.92; }
 
-/* 3. Bingkai foto Mempelai, Quote & Penutup */
-.oval-portrait {
-  padding: 8px;
-  border: 1.5px solid #c49a47;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18'%3E%3Crect width='18' height='18' fill='%236e4c2f'/%3E%3Cg fill='none' stroke='%23e8c468' stroke-width='0.9'%3E%3Cpolygon points='9,1 17,9 9,17 1,9'/%3E%3Ccircle cx='9' cy='9' r='2.3' fill='%23c49a47' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 14px 14px;
-  box-shadow: inset 0 0 0 2px #fffbf2, 0 18px 40px rgba(47,30,17,0.2);
-}
+/* Bingkai foto mempelai & penutup: kubah oval botanical lembut */
+.oval-portrait,
 .arch-closing-photo {
-  padding: 8px;
-  border: 1.5px solid #c49a47;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18'%3E%3Crect width='18' height='18' fill='%236e4c2f'/%3E%3Cg fill='none' stroke='%23e8c468' stroke-width='0.9'%3E%3Cpolygon points='9,1 17,9 9,17 1,9'/%3E%3Ccircle cx='9' cy='9' r='2.3' fill='%23c49a47' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 14px 14px;
-  box-shadow: inset 0 0 0 2px #fffbf2, 0 18px 38px rgba(47,30,17,0.22);
+  border-radius: 999px;
+  padding: 9px;
+  border: 1.5px solid #4d5e45;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e8ede2'/%3E%3Cpath d='M12,2 C16,7 16,17 12,22 C8,17 8,7 12,2 Z' fill='%234d5e45' fill-opacity='0.24'/%3E%3Cpath d='M2,12 C7,8 17,8 22,12 C17,16 7,16 2,12 Z' fill='%23c1a163' fill-opacity='0.34'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%234d5e45' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-size: 18px 18px;
+  box-shadow: inset 0 0 0 2px #fffdf8, 0 18px 38px rgba(44,56,39,0.16);
 }
-.frame-photo {
-  padding: 0;
-  border: 11px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Crect x='1' y='1' width='46' height='46' fill='none' stroke='%23ecd9ad' stroke-opacity='0.85' stroke-width='1.6'/%3E%3Cg fill='%23e8c468' fill-opacity='0.85'%3E%3Cpolygon points='8,1.5 11,4.5 8,7.5 5,4.5'/%3E%3Cpolygon points='24,1.5 27,4.5 24,7.5 21,4.5'/%3E%3Cpolygon points='40,1.5 43,4.5 40,7.5 37,4.5'/%3E%3Cpolygon points='8,40.5 11,43.5 8,46.5 5,43.5'/%3E%3Cpolygon points='24,40.5 27,43.5 24,46.5 21,43.5'/%3E%3Cpolygon points='40,40.5 43,43.5 40,46.5 37,43.5'/%3E%3Cpolygon points='4.5,14 7.5,17 4.5,20 1.5,17'/%3E%3Cpolygon points='4.5,28 7.5,31 4.5,34 1.5,31'/%3E%3Cpolygon points='43.5,14 46.5,17 43.5,20 40.5,17'/%3E%3Cpolygon points='43.5,28 46.5,31 43.5,34 40.5,31'/%3E%3C/g%3E%3C/svg%3E") 14 round;
-  border-radius: 0;
-  background: transparent;
-}
-.frame-photo img { border-radius: 0; }
+.arch-closing-photo { border-radius: 130px 130px 24px 24px; }
+.arch-closing-photo img { border-radius: 122px 122px 18px 18px; }
 
-/* 4. Kartu Acara (Akad & Resepsi) */
+.frame-photo {
+  border-radius: 140px 140px 18px 18px;
+  padding: 8px;
+  border: 1.5px solid rgba(230,213,178,0.85);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e8ede2'/%3E%3Cpath d='M12,2 C16,7 16,17 12,22 C8,17 8,7 12,2 Z' fill='%234d5e45' fill-opacity='0.24'/%3E%3Cpath d='M2,12 C7,8 17,8 22,12 C17,16 7,16 2,12 Z' fill='%23c1a163' fill-opacity='0.34'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%234d5e45' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-size: 18px 18px;
+}
+.frame-photo img { border-radius: 132px 132px 12px 12px; }
+
+/* Kartu Acara: kubah arch tinggi berlekuk (kontras tegas dengan kotak ukir tema-02) */
 .ev-arch {
-  border: 12px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  border-radius: 0;
-  padding: 34px 20px 28px;
-  box-shadow: 0 22px 48px rgba(0,0,0,0.32);
+  border-radius: 210px 210px 28px 28px;
+  border: 2px solid #4d5e45;
+  padding: 54px 24px 34px;
+  box-shadow:
+    inset 0 0 0 6px #fffdf8,
+    inset 0 0 0 7.5px rgba(193,161,99,0.75),
+    0 22px 46px rgba(0,0,0,0.26);
 }
 .ev-arch::before {
-  inset: 6px;
-  border-radius: 0;
-  border: 1px dashed rgba(155,116,56,0.42);
+  inset: 12px;
+  border-radius: 198px 198px 20px 20px;
+  border: 1px dashed rgba(77,94,69,0.34);
 }
 
-/* 5. Galeri 10 Bingkai Bermotif (Arch = pita kawung, Rect & Oval = border-image ukir) */
+/* Galeri 10 bingkai organik membulat + pita daun botanical */
 .g-frame {
-  border: 9px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  padding: 2px;
-  background: #fffbf2;
-  border-radius: 0;
-  outline: none;
-  box-shadow: 0 12px 26px rgba(47,30,17,0.18);
+  border-radius: 26px;
+  padding: 8px;
+  border: 1.5px solid rgba(77,94,69,0.55);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e8ede2'/%3E%3Cpath d='M12,2 C16,7 16,17 12,22 C8,17 8,7 12,2 Z' fill='%234d5e45' fill-opacity='0.24'/%3E%3Cpath d='M2,12 C7,8 17,8 22,12 C17,16 7,16 2,12 Z' fill='%23c1a163' fill-opacity='0.34'/%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%234d5e45' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-size: 16px 16px;
+  box-shadow: inset 0 0 0 2px #fffdf8, 0 12px 24px rgba(44,56,39,0.12);
 }
-.g-frame img { border-radius: 0 !important; }
-.g-frame.arch {
-  border: 1.5px solid #c49a47;
-  border-image: none;
-  padding: 7px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18'%3E%3Crect width='18' height='18' fill='%236e4c2f'/%3E%3Cg fill='none' stroke='%23e8c468' stroke-width='0.9'%3E%3Cpolygon points='9,1 17,9 9,17 1,9'/%3E%3Ccircle cx='9' cy='9' r='2.3' fill='%23c49a47' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 13px 13px;
-  border-radius: 72px 72px 6px 6px;
-}
-.g-frame.arch img {
-  border-radius: 64px 64px 3px 3px !important;
-  box-shadow: 0 0 0 1.5px #fffbf2;
-}
+.g-frame img { border-radius: 18px; }
+.g-frame.arch { border-radius: 120px 120px 18px 18px; }
+.g-frame.arch img { border-radius: 112px 112px 12px 12px; }
+.g-frame.oval { border-radius: 999px; }
+.g-frame.oval img { border-radius: 999px; }
+.g-frame.rect { border-radius: 26px 8px 26px 8px; }
+.g-frame.rect img { border-radius: 19px 4px 19px 4px; }
 
-/* 6. Kartu teks Live Streaming, Wedding Gift, Love Story & Buku Tamu */
+/* Kartu teks lembut membulat (tanpa sudut siku) */
 .stream-card,
 .gift-wrap {
-  border: 10px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Crect x='1' y='1' width='46' height='46' fill='none' stroke='%23ecd9ad' stroke-opacity='0.85' stroke-width='1.6'/%3E%3Cg fill='%23e8c468' fill-opacity='0.85'%3E%3Cpolygon points='8,1.5 11,4.5 8,7.5 5,4.5'/%3E%3Cpolygon points='24,1.5 27,4.5 24,7.5 21,4.5'/%3E%3Cpolygon points='40,1.5 43,4.5 40,7.5 37,4.5'/%3E%3Cpolygon points='8,40.5 11,43.5 8,46.5 5,43.5'/%3E%3Cpolygon points='24,40.5 27,43.5 24,46.5 21,43.5'/%3E%3Cpolygon points='40,40.5 43,43.5 40,46.5 37,43.5'/%3E%3Cpolygon points='4.5,14 7.5,17 4.5,20 1.5,17'/%3E%3Cpolygon points='4.5,28 7.5,31 4.5,34 1.5,31'/%3E%3Cpolygon points='43.5,14 46.5,17 43.5,20 40.5,17'/%3E%3Cpolygon points='43.5,28 46.5,31 43.5,34 40.5,31'/%3E%3C/g%3E%3C/svg%3E") 14 round;
-  border-radius: 0;
-  background: rgba(47,30,17,0.42);
-  padding: 28px 18px;
+  border-radius: 36px;
+  border: 1.5px solid rgba(230,213,178,0.68);
+  box-shadow: inset 0 0 0 5px rgba(255,250,240,0.06), inset 0 0 0 6px rgba(230,213,178,0.38);
+  background: rgba(31,40,28,0.48);
 }
 .s-item {
-  border: 8px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  border-radius: 0;
-  background: rgba(255,251,242,0.88);
+  border-radius: 22px 6px 22px 6px;
+  border: 1.5px solid rgba(193,161,99,0.55);
+  box-shadow: inset 0 0 0 3px #fffdf8;
+  background: rgba(255,253,248,0.92);
 }
-.gift-card {
-  border: 7px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  border-radius: 0;
-  padding: 12px;
+.gift-card { border-radius: 18px; border: 1.5px solid rgba(193,161,99,0.5); }
+.w-item { border-radius: 16px; border: 1px solid rgba(77,94,69,0.2); }
+
+
+/* ===== TOMBOL MENU HALAMAN (PAKET PREMIUM) ===== */
+.fab-menu {
+  position: fixed;
+  left: max(16px, calc((100vw - 440px) / 2 + 16px));
+  bottom: 20px;
+  z-index: 95;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold-soft);
+  background: var(--sage-dark);
+  color: #fffaf0;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.24);
+  transition: opacity 0.45s ease, transform 0.25s var(--ease);
 }
-.w-item {
-  border: 6px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='1' y='1' width='58' height='58' fill='none' stroke='%239b7438' stroke-width='2'/%3E%3Crect x='6' y='6' width='48' height='48' fill='none' stroke='%23c49a47' stroke-width='1.2'/%3E%3Cg fill='%23b5893f'%3E%3Cpolygon points='10,2 14,6 10,10 6,6'/%3E%3Cpolygon points='30,2 34,6 30,10 26,6'/%3E%3Cpolygon points='50,2 54,6 50,10 46,6'/%3E%3Cpolygon points='10,50 14,54 10,58 6,54'/%3E%3Cpolygon points='30,50 34,54 30,58 26,54'/%3E%3Cpolygon points='50,50 54,54 50,58 46,54'/%3E%3Cpolygon points='6,16 10,20 6,24 2,20'/%3E%3Cpolygon points='6,26 10,30 6,34 2,30'/%3E%3Cpolygon points='6,36 10,40 6,44 2,40'/%3E%3Cpolygon points='54,16 58,20 54,24 50,20'/%3E%3Cpolygon points='54,26 58,30 54,34 50,30'/%3E%3Cpolygon points='54,36 58,40 54,44 50,40'/%3E%3C/g%3E%3Cg fill='%234a311d'%3E%3Ccircle cx='10' cy='6' r='1.1'/%3E%3Ccircle cx='30' cy='6' r='1.1'/%3E%3Ccircle cx='50' cy='6' r='1.1'/%3E%3Ccircle cx='10' cy='54' r='1.1'/%3E%3Ccircle cx='30' cy='54' r='1.1'/%3E%3Ccircle cx='50' cy='54' r='1.1'/%3E%3C/g%3E%3C/svg%3E") 18 round;
-  border-radius: 0;
-  padding: 10px;
+.fab-menu.visible { opacity: 1; pointer-events: auto; }
+.fab-menu:active { transform: scale(0.92); }
+
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  max-width: 440px;
+  margin: 0 auto;
+  z-index: 180;
+  background: rgba(20, 18, 14, 0.56);
+  display: flex;
+  align-items: flex-end;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
 }
+.nav-overlay.open { opacity: 1; pointer-events: auto; }
+
+.nav-sheet {
+  width: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 2px solid var(--gold);
+  border-radius: 22px 22px 0 0;
+  padding: 18px 18px 24px;
+  transform: translateY(100%);
+  transition: transform 0.35s var(--ease);
+  box-shadow: 0 -12px 34px rgba(0,0,0,0.22);
+}
+.nav-overlay.open .nav-sheet { transform: translateY(0); }
+
+.nav-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--sage-dark);
+}
+.nav-close {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(193,161,99,0.6);
+  background: transparent;
+  color: var(--sage-dark);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nav-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.nav-grid a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--cream);
+  border: 1px solid rgba(193,161,99,0.42);
+  color: var(--sage-dark);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.nav-grid a[hidden] { display: none; }
+.nav-grid a:active { background: var(--gold-soft); transform: scale(0.97); }

@@ -1,3 +1,4 @@
+<!-- ZAR STUDIO | TEMA 02 JAVANESE ROYAL | PAKET PREMIUM -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -123,7 +124,7 @@
       </section>
 
       <!-- ===== HALAMAN 3: WITH LOVE / DOA ===== -->
-      <section class="band band-dark full-page">
+      <section class="band band-dark full-page" id="quoteSection">
         <div class="band-shadow" data-layer="background" data-pdepth="0.08" aria-hidden="true"></div>
         <div class="band-shadow-soft" data-layer="trees" aria-hidden="true"></div>
         <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -138,7 +139,7 @@
       </section>
 
       <!-- ===== HALAMAN 4: MEMPELAI WANITA ===== -->
-      <section class="band band-cream full-page">
+      <section class="band band-cream full-page" id="brideSection">
         <div class="band-shadow light-mode" data-layer="trees" data-pdepth="0.06" aria-hidden="true"></div>
         <div class="band-deco band-deco-tr" data-layer="fgRight" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
@@ -161,7 +162,7 @@
       </section>
 
       <!-- ===== HALAMAN 5: MEMPELAI PRIA ===== -->
-      <section class="band band-linen full-page">
+      <section class="band band-linen full-page" id="groomSection">
         <div class="band-shadow light-mode" data-layer="midground" data-pdepth="0.06" aria-hidden="true"></div>
         <div class="band-deco band-deco-tl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
@@ -201,7 +202,7 @@
       </section>
 
       <!-- ===== HALAMAN 7: RANGKAIAN ACARA ===== -->
-      <section class="band band-dark">
+      <section class="band band-dark" id="eventsSection">
         <div class="band-shadow" data-layer="midground" data-pdepth="0.06" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl dark-tint" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-deco band-deco-br dark-tint" data-layer="fgRight" aria-hidden="true"></div>
@@ -210,7 +211,7 @@
       </section>
 
       <!-- ===== HALAMAN 8: LOVE STORY ===== -->
-      <section class="band band-cream full-page">
+      <section class="band band-cream full-page" id="storySection">
         <div class="band-shadow light-mode" data-layer="background" data-pdepth="0.05" aria-hidden="true"></div>
         <div class="band-deco band-deco-tr" data-layer="fgRight" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
@@ -222,7 +223,7 @@
       </section>
 
       <!-- ===== HALAMAN 9: GALERI 10 BINGKAI FOTO ===== -->
-      <section class="band band-linen">
+      <section class="band band-linen" id="gallerySection">
         <div class="band-shadow light-mode" data-layer="trees" data-pdepth="0.05" aria-hidden="true"></div>
         <div class="band-deco band-deco-tl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
@@ -253,7 +254,7 @@
       </section>
 
       <!-- ===== HALAMAN 10: WEDDING GIFT ===== -->
-      <section class="band band-dark">
+      <section class="band band-dark" id="giftSection">
         <div class="band-shadow" data-layer="trees" data-pdepth="0.05" aria-hidden="true"></div>
         <div class="band-deco band-deco-tr dark-tint" data-layer="fgRight" aria-hidden="true"></div>
         <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -270,7 +271,7 @@
       </section>
 
       <!-- ===== HALAMAN 11: WISHES & RSVP ===== -->
-      <section class="band band-cream">
+      <section class="band band-cream" id="rsvpSection">
         <div class="band-shadow light-mode" data-layer="midground" data-pdepth="0.05" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="wishes-card band-inner anim reveal-rise">
@@ -294,7 +295,7 @@
       </section>
 
       <!-- ===== HALAMAN 12: PENUTUP ===== -->
-      <section class="band band-closing full-page">
+      <section class="band band-closing full-page" id="closingSection">
         <div class="band-shadow light-mode" data-layer="background" data-pdepth="0.06" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
@@ -324,6 +325,30 @@
       <button class="lb-x" id="lbX" type="button">&times;</button>
       <img id="lbImg" src="" alt="Foto" />
       <p id="lbCap"></p>
+    </div>
+
+    <button class="fab-menu" id="menuBtn" type="button" aria-label="Menu Halaman">☰</button>
+    <div class="nav-overlay" id="navOverlay">
+      <div class="nav-sheet" role="dialog" aria-label="Menu Halaman">
+        <div class="nav-head">
+          <span>Menu Halaman</span>
+          <button class="nav-close" id="navClose" type="button" aria-label="Tutup">&times;</button>
+        </div>
+        <nav class="nav-grid" id="navGrid">
+          <a href="#heroStage">Opening</a>
+          <a href="#quoteSection">Doa &amp; Quote</a>
+          <a href="#brideSection">Mempelai Wanita</a>
+          <a href="#groomSection">Mempelai Pria</a>
+          <a href="#saveDateSection">Save The Date</a>
+          <a href="#eventsSection">Rangkaian Acara</a>
+          <a href="#storySection">Love Story</a>
+          <a href="#gallerySection">Galeri Foto</a>
+          <a href="#liveStreamSection" id="navLiveLink" hidden>Live Streaming</a>
+          <a href="#giftSection">Wedding Gift</a>
+          <a href="#rsvpSection">Wishes &amp; RSVP</a>
+          <a href="#closingSection">Penutup</a>
+        </nav>
+      </div>
     </div>
 
     <button class="fab-music" id="musicBtn" type="button" aria-label="Musik">♪</button>

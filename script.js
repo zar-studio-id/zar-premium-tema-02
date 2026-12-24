@@ -134,6 +134,7 @@
   // Add-on Live Streaming (hanya tampil jika diaktifkan di config.js)
   if (cfg.addons && cfg.addons.liveStreaming) {
     $("liveStreamSection").hidden = false;
+    if ($("navLiveLink")) $("navLiveLink").hidden = false;
     $("streamDate").textContent = cfg.liveStream.date;
     $("streamTime").textContent = cfg.liveStream.time;
     $("streamLink").textContent = cfg.liveStream.platformLabel;
@@ -204,11 +205,32 @@
     }
   });
 
+  // Menu Halaman Cepat (Paket Premium)
+  const menuBtn = $("menuBtn");
+  const navOverlay = $("navOverlay");
+  const navClose = $("navClose");
+  if (menuBtn && navOverlay) {
+    menuBtn.addEventListener("click", () => navOverlay.classList.add("open"));
+    navClose?.addEventListener("click", () => navOverlay.classList.remove("open"));
+    navOverlay.addEventListener("click", (e) => {
+      if (e.target === navOverlay) navOverlay.classList.remove("open");
+    });
+    navOverlay.querySelectorAll("a[href^='#']").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute("href"));
+        navOverlay.classList.remove("open");
+        if (target) target.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+  }
+
   $("openBtn").addEventListener("click", () => {
     $("cover").classList.add("opened");
     document.body.classList.remove("locked");
     $("heroStage").classList.add("play");
     musicBtn.classList.add("visible");
+    if (menuBtn) menuBtn.classList.add("visible");
     window.scrollTo({ top: 0, behavior: "instant" });
     playMusic();
   });
@@ -289,7 +311,7 @@
   setInterval(cdTick, 1000);
 
   // RSVP & Ucapan (SheetDB terintegrasi)
-  const STORE = "zar_premium_tema02_wishes_v1";
+  const STORE = "zar_premium_repo_wishes_v1";
   let wishes = [];
   try {
     const s = JSON.parse(localStorage.getItem(STORE) || "null");
