@@ -1,11 +1,11 @@
-<!-- ZAR STUDIO | TEMA 02 JAVANESE ROYAL | PAKET STANDAR -->
+<!-- ZAR STUDIO | TEMA 02 JAVANESE ROYAL | PAKET PREMIUM -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Pria &amp; Wanita — Paket Standar | Tema 02 Javanese Royal | ZAR STUDIO</title>
-  <meta name="description" content="Undangan Digital 2.5D Motion Paket Standar Tema 02 Javanese Royal — ZAR STUDIO" />
+  <title>Pria &amp; Wanita — Tema 02 Javanese Royal | ZAR STUDIO</title>
+  <meta name="description" content="Undangan Digital 2.5D Motion Paket Premium — ZAR STUDIO" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -14,16 +14,21 @@
 <body class="locked">
   <div class="shell">
 
-    <!-- ===== HALAMAN 1: COVER 2.5D & GERBANG BATIK KAWUNG ===== -->
+    <!-- ===== HALAMAN 1: COVER 2.5D + GERBANG PEMBUKA (Beat 1) ===== -->
     <section class="cover" id="cover">
       <div class="gate gate-left" aria-hidden="true">
+        <div class="gate-wash gate-wash-l"></div>
         <div class="gate-deco gate-deco-bl" data-layer="fgLeft"></div>
       </div>
       <div class="gate gate-right" aria-hidden="true">
+        <div class="gate-wash gate-wash-r"></div>
         <div class="gate-deco gate-deco-br" data-layer="fgRight"></div>
       </div>
 
+      <!-- Bayangan tema & satwa halus di sampul -->
       <div class="cover-bg-shadow" data-layer="background" aria-hidden="true"></div>
+      <div class="cover-mid-shadow" data-layer="midground" aria-hidden="true"></div>
+      <div class="cover-mist" aria-hidden="true"></div>
       <div class="cover-wildlife" aria-hidden="true">
         <i class="firefly ff1"></i>
         <i class="firefly ff2"></i>
@@ -34,11 +39,16 @@
       </div>
 
       <div class="cover-card jawa-frame">
+        <span class="j-corner jc-tl" aria-hidden="true"></span>
+        <span class="j-corner jc-tr" aria-hidden="true"></span>
+        <span class="j-corner jc-bl" aria-hidden="true"></span>
+        <span class="j-corner jc-br" aria-hidden="true"></span>
         <span class="j-crest" aria-hidden="true">◆</span>
         <div class="monogram c-stagger c-d1" id="coverMonogram">P&amp;W</div>
         <p class="eyebrow c-stagger c-d2">THE WEDDING OF</p>
         <div class="cover-oval c-stagger c-d3">
           <img id="coverPhoto" src="" alt="Foto Mempelai" />
+          <span class="oval-glow" aria-hidden="true"></span>
         </div>
         <h1 class="cover-title c-stagger c-d4" id="coverTitle">Pria &amp; Wanita</h1>
         <p class="dear c-stagger c-d5">Kepada Yth.</p>
@@ -48,15 +58,25 @@
     </section>
 
     <main id="content">
-      <!-- ===== HALAMAN 2: OPENING 3-LAYER 2.5D MOTION ===== -->
+      <!-- ===== HALAMAN 2: OPENING 5-LAYER 2.5D MOTION (Beat 2–5) ===== -->
       <section class="hero-stage" id="heroStage">
-        <div class="parallax-wrap z-bg" data-depth="0.10">
+        <div class="parallax-wrap z-bg" data-depth="0.08">
           <div class="layer bg-layer" id="bgLayer"></div>
         </div>
         <div class="sun-haze" aria-hidden="true"></div>
+        <div class="parallax-wrap z-trees" data-depth="0.18">
+          <div class="layer trees-layer" id="treesLayer"></div>
+        </div>
         <div class="mist m1" aria-hidden="true"></div>
+        <div class="mist m2" aria-hidden="true"></div>
+        <div class="parallax-wrap z-mid" data-depth="0.28">
+          <div class="layer mid-layer" id="midLayer"></div>
+        </div>
 
-        <!-- Bingkai Gunungan emas transparan di belakang layer melati depan -->
+        <!-- Cloud/smoke bloom sebelum bingkai emas tergambar -->
+        <div class="hero-bloom" aria-hidden="true"></div>
+
+        <!-- Bingkai teks transparan berornamen emas (tenggelam di belakang layer foreground) -->
         <div class="hero-card" id="heroCard">
           <svg class="hero-arch-svg" viewBox="0 0 300 420" preserveAspectRatio="none" aria-hidden="true">
             <path class="arch-line outer" d="M26,396 L26,118 L48,118 L48,96 L84,96 L150,18 L216,96 L252,96 L252,118 L274,118 L274,396 L256,396 L256,406 L44,406 L44,396 Z" />
@@ -75,71 +95,100 @@
           </div>
         </div>
 
-        <div class="parallax-wrap z-fg" data-depth="0.34">
+        <!-- Layer foreground diletakkan di DEPAN pinggiran bingkai emas untuk kedalaman 2.5D -->
+        <div class="parallax-wrap z-fg" data-depth="0.42">
           <div class="layer fg-left-layer" id="fgLeftLayer"></div>
         </div>
-        <div class="parallax-wrap z-fg" data-depth="0.34">
+        <div class="parallax-wrap z-fg" data-depth="0.42">
           <div class="layer fg-right-layer" id="fgRightLayer"></div>
         </div>
 
         <div class="wildlife" aria-hidden="true">
+          <i class="bird b1"></i>
+          <i class="bird b2"></i>
+          <i class="bird b4"></i>
           <i class="firefly ff-h1"></i>
           <i class="firefly ff-h2"></i>
           <i class="firefly ff-h3"></i>
           <i class="firefly ff-h4"></i>
+          <i class="firefly ff-h5"></i>
           <b class="melati mp1"></b>
           <b class="melati mp2"></b>
           <b class="melati mp3"></b>
           <b class="melati mp4"></b>
+          <b class="melati mp5"></b>
+          <b class="melati mp6"></b>
         </div>
+
+
       </section>
 
-      <!-- ===== HALAMAN 3: WITH LOVE / DOA (Watermark Batik Kawung 1/2) ===== -->
-      <section class="band band-dark" id="quoteSection">
-        <div class="band-shadow" data-layer="background" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 3: WITH LOVE / DOA ===== -->
+      <section class="band band-dark full-page" id="quoteSection">
+        <div class="band-shadow" data-layer="background" data-pdepth="0.08" aria-hidden="true"></div>
+        <div class="band-shadow-soft" data-layer="trees" aria-hidden="true"></div>
+        <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <div class="band-inner">
-          <p class="eyebrow light anim reveal-rise">WITH LOVE</p>
-          <p class="quote-txt anim reveal-rise d1" id="quoteText"></p>
-          <p class="quote-src anim reveal-rise d2" id="quoteSource"></p>
+          <div class="frame-photo anim reveal-zoom">
+            <img id="quotePhoto" src="" alt="Foto Quote" loading="lazy" />
+          </div>
+          <p class="eyebrow light anim reveal-rise d1">WITH LOVE</p>
+          <p class="quote-txt anim reveal-rise d2" id="quoteText"></p>
+          <p class="quote-src anim reveal-rise d3" id="quoteSource"></p>
         </div>
       </section>
 
-      <!-- ===== HALAMAN 4: KEDUA MEMPELAI (1 HALAMAN GABUNGAN) ===== -->
-      <section class="band band-cream">
-        <div class="band-shadow light-mode" data-layer="background" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 4: MEMPELAI WANITA ===== -->
+      <section class="band band-cream full-page" id="brideSection">
+        <div class="band-shadow light-mode" data-layer="trees" data-pdepth="0.06" aria-hidden="true"></div>
+        <div class="band-deco band-deco-tr" data-layer="fgRight" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
-        <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
-        <div class="band-inner">
-          <p class="eyebrow anim reveal-rise">THE COUPLE</p>
-          <p class="lead anim reveal-rise d1">Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i pada pernikahan kami:</p>
-
-          <div class="couple-block anim reveal-left d1">
-            <div class="oval-portrait">
-              <img id="bridePhoto" src="" alt="Mempelai Wanita" loading="lazy" />
-            </div>
-            <h3 class="script-name" id="brideNick"></h3>
-            <p class="full-name" id="brideName"></p>
-            <p class="parents" id="brideParent"></p>
-            <span class="ig-badge" id="brideIg"></span>
+        <div class="band-wildlife" aria-hidden="true">
+          <i class="bird sb1"></i>
+          <b class="petal sp1"></b>
+          <b class="petal sp2"></b>
+        </div>
+        <div class="profile-page band-inner">
+          <p class="eyebrow anim reveal-rise">THE BRIDE</p>
+          <p class="lead anim reveal-rise d1">Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i pada pernikahan putri kami:</p>
+          <div class="oval-portrait anim reveal-zoom d2">
+            <img id="bridePhoto" src="" alt="Mempelai Wanita" loading="lazy" />
           </div>
-
-          <div class="amp anim reveal-pop">&amp;</div>
-
-          <div class="couple-block anim reveal-right d1">
-            <div class="oval-portrait">
-              <img id="groomPhoto" src="" alt="Mempelai Pria" loading="lazy" />
-            </div>
-            <h3 class="script-name" id="groomNick"></h3>
-            <p class="full-name" id="groomName"></p>
-            <p class="parents" id="groomParent"></p>
-            <span class="ig-badge" id="groomIg"></span>
-          </div>
+          <h3 class="script-name anim reveal-left d3" id="brideNick"></h3>
+          <p class="full-name anim reveal-rise d3" id="brideName"></p>
+          <p class="parents anim reveal-rise d4" id="brideParent"></p>
+          <span class="ig-badge anim reveal-pop d4" id="brideIg"></span>
         </div>
       </section>
 
-      <!-- ===== HALAMAN 5: SAVE THE DATE & COUNTDOWN ===== -->
+      <!-- ===== HALAMAN 5: MEMPELAI PRIA ===== -->
+      <section class="band band-linen full-page" id="groomSection">
+        <div class="band-shadow light-mode" data-layer="midground" data-pdepth="0.06" aria-hidden="true"></div>
+        <div class="band-deco band-deco-tl" data-layer="fgLeft" aria-hidden="true"></div>
+        <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-wildlife" aria-hidden="true">
+          <i class="bird sb2"></i>
+          <b class="petal sp3"></b>
+          <b class="petal sp4"></b>
+        </div>
+        <div class="profile-page band-inner">
+          <p class="eyebrow anim reveal-rise">THE GROOM</p>
+          <div class="amp anim reveal-pop d1">&amp;</div>
+          <div class="oval-portrait anim reveal-zoom d2">
+            <img id="groomPhoto" src="" alt="Mempelai Pria" loading="lazy" />
+          </div>
+          <h3 class="script-name anim reveal-right d3" id="groomNick"></h3>
+          <p class="full-name anim reveal-rise d3" id="groomName"></p>
+          <p class="parents anim reveal-rise d4" id="groomParent"></p>
+          <span class="ig-badge anim reveal-pop d4" id="groomIg"></span>
+        </div>
+      </section>
+
+      <!-- ===== HALAMAN 6: SAVE THE DATE & COUNTDOWN ===== -->
       <section class="band band-photo" id="saveDateSection">
         <div class="photo-dim"></div>
+        <div class="band-shadow dark-overlay" data-layer="background" aria-hidden="true"></div>
+        <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="rel band-inner">
           <p class="eyebrow light anim reveal-rise">SAVE THE DATE</p>
           <h2 class="serif-title light anim reveal-rise d1">Menuju Hari Bahagia</h2>
@@ -152,15 +201,20 @@
         </div>
       </section>
 
-      <!-- ===== HALAMAN 6: RANGKAIAN ACARA (Watermark Batik Kawung 2/2) ===== -->
+      <!-- ===== HALAMAN 7: RANGKAIAN ACARA ===== -->
       <section class="band band-dark" id="eventsSection">
-        <div class="band-shadow" data-layer="background" aria-hidden="true"></div>
+        <div class="band-shadow" data-layer="midground" data-pdepth="0.06" aria-hidden="true"></div>
+        <div class="band-deco band-deco-bl dark-tint" data-layer="fgLeft" aria-hidden="true"></div>
+        <div class="band-deco band-deco-br dark-tint" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <div class="events-stack band-inner" id="eventsStack"></div>
       </section>
 
-      <!-- ===== HALAMAN 7: LOVE STORY (3 TAHAP) ===== -->
-      <section class="band band-cream">
-        <div class="band-shadow light-mode" data-layer="background" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 8: LOVE STORY ===== -->
+      <section class="band band-cream full-page" id="storySection">
+        <div class="band-shadow light-mode" data-layer="background" data-pdepth="0.05" aria-hidden="true"></div>
+        <div class="band-deco band-deco-tr" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-inner">
           <p class="eyebrow anim reveal-rise">OUR JOURNEY</p>
           <h2 class="serif-title anim reveal-rise d1">Love Story</h2>
@@ -168,21 +222,42 @@
         </div>
       </section>
 
-      <!-- ===== HALAMAN 8: GALERI 6 BINGKAI FOTO ===== -->
-      <section class="band band-linen">
-        <div class="band-shadow light-mode" data-layer="background" aria-hidden="true"></div>
-        <div class="band-deco band-deco-tr" data-layer="fgRight" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 9: GALERI 10 BINGKAI FOTO ===== -->
+      <section class="band band-linen" id="gallerySection">
+        <div class="band-shadow light-mode" data-layer="trees" data-pdepth="0.05" aria-hidden="true"></div>
+        <div class="band-deco band-deco-tl" data-layer="fgLeft" aria-hidden="true"></div>
+        <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-wildlife" aria-hidden="true">
+          <b class="petal sp1"></b>
+          <b class="petal sp3"></b>
+        </div>
         <div class="band-inner">
           <p class="eyebrow anim reveal-rise">MOMEN ABADI</p>
           <h2 class="serif-title anim reveal-rise d1">Our Gallery</h2>
-          <p class="lead anim reveal-rise d2">6 bingkai kenangan menuju hari istimewa. Ketuk foto untuk memperbesar.</p>
-          <div class="gallery-6" id="galleryGrid"></div>
+          <p class="lead anim reveal-rise d2">10 bingkai kenangan menuju hari istimewa. Ketuk foto untuk memperbesar.</p>
+          <div class="gallery-10" id="galleryGrid"></div>
         </div>
       </section>
 
-      <!-- ===== HALAMAN 9: WEDDING GIFT ===== -->
-      <section class="band band-dark">
+      <!-- ===== ADD-ON OPSIONAL: LIVE STREAMING (Otomatis sembunyi jika off) ===== -->
+      <section class="band band-dark" id="liveStreamSection" hidden>
         <div class="band-shadow" data-layer="background" aria-hidden="true"></div>
+        <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="stream-card band-inner anim reveal-arch">
+          <p class="eyebrow light">ADD-ON • VIRTUAL MOMENTS</p>
+          <h2 class="serif-title light">Live Streaming</h2>
+          <p class="lead light">Bagi kerabat yang berhalangan hadir secara langsung, silakan saksikan prosesi secara virtual:</p>
+          <p class="stream-info" id="streamDate"></p>
+          <p class="stream-info" id="streamTime"></p>
+          <a class="btn-gold btn-shimmer" id="streamLink" target="_blank" rel="noopener noreferrer">Tonton Live</a>
+        </div>
+      </section>
+
+      <!-- ===== HALAMAN 10: WEDDING GIFT ===== -->
+      <section class="band band-dark" id="giftSection">
+        <div class="band-shadow" data-layer="trees" data-pdepth="0.05" aria-hidden="true"></div>
+        <div class="band-deco band-deco-tr dark-tint" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-motes" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="gift-wrap band-inner anim reveal-arch">
           <p class="eyebrow light">TANDA KASIH</p>
           <h2 class="serif-title light">Wedding Gift</h2>
@@ -195,9 +270,10 @@
         </div>
       </section>
 
-      <!-- ===== HALAMAN 10: BUKU TAMU & RSVP ===== -->
-      <section class="band band-cream">
-        <div class="band-shadow light-mode" data-layer="background" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 11: WISHES & RSVP ===== -->
+      <section class="band band-cream" id="rsvpSection">
+        <div class="band-shadow light-mode" data-layer="midground" data-pdepth="0.05" aria-hidden="true"></div>
+        <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="wishes-card band-inner anim reveal-rise">
           <p class="eyebrow">BUKU TAMU</p>
           <h2 class="serif-title">Wishes &amp; RSVP</h2>
@@ -218,11 +294,18 @@
         </div>
       </section>
 
-      <!-- ===== HALAMAN 11: PENUTUP ===== -->
-      <section class="band band-closing">
-        <div class="band-shadow light-mode" data-layer="background" aria-hidden="true"></div>
+      <!-- ===== HALAMAN 12: PENUTUP ===== -->
+      <section class="band band-closing full-page" id="closingSection">
+        <div class="band-shadow light-mode" data-layer="background" data-pdepth="0.06" aria-hidden="true"></div>
         <div class="band-deco band-deco-bl" data-layer="fgLeft" aria-hidden="true"></div>
         <div class="band-deco band-deco-br" data-layer="fgRight" aria-hidden="true"></div>
+        <div class="band-wildlife" aria-hidden="true">
+          <i class="bird sb1"></i>
+          <i class="butterfly bf-close"></i>
+          <b class="petal sp1"></b>
+          <b class="petal sp2"></b>
+          <b class="petal sp4"></b>
+        </div>
         <div class="band-inner">
           <div class="arch-closing-photo anim reveal-zoom">
             <img id="closingPhoto" src="" alt="Foto Penutup" loading="lazy" />
@@ -242,6 +325,30 @@
       <button class="lb-x" id="lbX" type="button">&times;</button>
       <img id="lbImg" src="" alt="Foto" />
       <p id="lbCap"></p>
+    </div>
+
+    <button class="fab-menu" id="menuBtn" type="button" aria-label="Menu Halaman">☰</button>
+    <div class="nav-overlay" id="navOverlay">
+      <div class="nav-sheet" role="dialog" aria-label="Menu Halaman">
+        <div class="nav-head">
+          <span>Menu Halaman</span>
+          <button class="nav-close" id="navClose" type="button" aria-label="Tutup">&times;</button>
+        </div>
+        <nav class="nav-grid" id="navGrid">
+          <a href="#heroStage">Opening</a>
+          <a href="#quoteSection">Doa &amp; Quote</a>
+          <a href="#brideSection">Mempelai Wanita</a>
+          <a href="#groomSection">Mempelai Pria</a>
+          <a href="#saveDateSection">Save The Date</a>
+          <a href="#eventsSection">Rangkaian Acara</a>
+          <a href="#storySection">Love Story</a>
+          <a href="#gallerySection">Galeri Foto</a>
+          <a href="#liveStreamSection" id="navLiveLink" hidden>Live Streaming</a>
+          <a href="#giftSection">Wedding Gift</a>
+          <a href="#rsvpSection">Wishes &amp; RSVP</a>
+          <a href="#closingSection">Penutup</a>
+        </nav>
+      </div>
     </div>
 
     <button class="fab-music" id="musicBtn" type="button" aria-label="Musik">♪</button>

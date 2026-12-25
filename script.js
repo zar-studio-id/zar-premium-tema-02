@@ -1,5 +1,5 @@
 (() => {
-  const cfg = window.STANDAR_CONFIG;
+  const cfg = window.PREMIUM_CONFIG;
   if (!cfg) return;
   const $ = (id) => document.getElementById(id);
 
@@ -30,6 +30,7 @@
   $("heroDate").textContent = cfg.couple.dateDisplay;
 
   $("coverPhoto").src = cfg.couple.coverPhoto;
+  $("quotePhoto").src = cfg.couple.quotePhoto;
   $("closingPhoto").src = cfg.couple.closingPhoto;
   $("saveDateSection").style.backgroundImage = `url('${cfg.couple.saveDatePhoto}')`;
 
@@ -48,14 +49,17 @@
   $("groomParent").textContent = cfg.couple.groom.childOrder;
   $("groomIg").textContent = cfg.couple.groom.instagram;
 
-  // 3 Lapisan Ilustrasi 2.5D di Opening Hero
+  // 5 Lapisan Ilustrasi 2.5D di Opening Hero
   if (cfg.layers.background) $("bgLayer").style.backgroundImage = `url('${cfg.layers.background}')`;
+  if (cfg.layers.trees) $("treesLayer").style.backgroundImage = `url('${cfg.layers.trees}')`;
+  if (cfg.layers.midground) $("midLayer").style.backgroundImage = `url('${cfg.layers.midground}')`;
   if (cfg.layers.fgLeft) $("fgLeftLayer").style.backgroundImage = `url('${cfg.layers.fgLeft}')`;
   if (cfg.layers.fgRight) $("fgRightLayer").style.backgroundImage = `url('${cfg.layers.fgRight}')`;
 
-  // Terapkan bayangan & dekorasi sudut ke sampul dan halaman
+  // Terapkan background bayangan & dekorasi sudut ke sampul dan SEMUA halaman
   document.querySelectorAll("[data-layer]").forEach((el) => {
-    const url = cfg.layers && cfg.layers[el.dataset.layer];
+    const key = el.dataset.layer;
+    const url = cfg.layers && cfg.layers[key];
     if (url) el.style.backgroundImage = `url('${url}')`;
   });
 
@@ -66,11 +70,11 @@
   $("brandIg").href = cfg.brand.instagram;
   $("brandWa").href = cfg.brand.whatsapp;
 
-  // Acara
+  // Acara (dengan animasi muncul arch)
   $("eventsStack").innerHTML = cfg.events
     .map(
       (ev, i) => `
-      <div class="ev-arch anim reveal-arch" style="transition-delay:${i * 120}ms">
+      <div class="ev-arch anim reveal-arch" style="transition-delay:${i * 140}ms">
         <h3>${ev.title}</h3>
         <p class="ev-day">${ev.day}</p>
         <p class="ev-num">${ev.dateNum}</p>
@@ -83,11 +87,11 @@
     )
     .join("");
 
-  // Love Story (3 tahap)
+  // Love Story (muncul bergantian kiri/kanan bertahap)
   $("storyWrap").innerHTML = cfg.loveStory
     .map(
       (s, i) => `
-      <div class="s-item anim ${i % 2 === 0 ? "reveal-right" : "reveal-rise"}" style="transition-delay:${i * 100}ms">
+      <div class="s-item anim ${i % 2 === 0 ? "reveal-right" : "reveal-rise"}" style="transition-delay:${i * 110}ms">
         <span>${s.year}</span>
         <h4>${s.stage}</h4>
         <p>${s.text}</p>
@@ -95,14 +99,22 @@
     )
     .join("");
 
-  // Galeri 6 Bingkai + Animasi muncul per foto + Lightbox
+  // Galeri 10 Bingkai + Animasi muncul per foto saat di-scroll + Lightbox
   $("galleryGrid").innerHTML = cfg.gallery
-    .map(
-      (g, idx) => `
-      <div class="g-frame ${g.frame || "rect"} anim ${idx % 2 === 0 ? "reveal-left" : "reveal-right"}" data-idx="${idx}" style="transition-delay:${(idx % 2) * 100}ms">
-        <img src="${g.src}" alt="${g.caption || `Foto ${idx + 1}`}" loading="lazy" />
-      </div>`
-    )
+    .map((g, idx) => {
+      const cls = g.frame || "rect";
+      const isWide = cls.includes("wide");
+      const animClass = isWide
+        ? "reveal-zoom"
+        : idx % 2 === 0
+        ? "reveal-left"
+        : "reveal-right";
+      const delay = isWide ? 80 : (idx % 2) * 110;
+      return `
+        <div class="g-frame ${cls} anim ${animClass}" data-idx="${idx}" style="transition-delay:${delay}ms">
+          <img src="${g.src}" alt="${g.caption || `Foto ${idx + 1}`}" loading="lazy" />
+        </div>`;
+    })
     .join("");
 
   const lb = $("lb");
@@ -119,6 +131,16 @@
     if (e.target === lb) lb.classList.remove("open");
   });
 
+  // Add-on Live Streaming (hanya tampil jika diaktifkan di config.js)
+  if (cfg.addons && cfg.addons.liveStreaming) {
+    $("liveStreamSection").hidden = false;
+    if ($("navLiveLink")) $("navLiveLink").hidden = false;
+    $("streamDate").textContent = cfg.liveStream.date;
+    $("streamTime").textContent = cfg.liveStream.time;
+    $("streamLink").textContent = cfg.liveStream.platformLabel;
+    $("streamLink").href = cfg.liveStream.url;
+  }
+
   // Wedding Gift
   $("giftList").innerHTML = cfg.gifts
     .map(
@@ -129,7 +151,7 @@
           <button class="copy-btn" type="button" data-copy="${g.accountNumber}" data-label="${g.bank}">Copy</button>
         </div>
         <div style="font-size:15px;font-weight:700;letter-spacing:0.06em;">${g.accountNumber}</div>
-        <div style="font-size:12px;color:#735d49;">a.n. ${g.accountName}</div>
+        <div style="font-size:12px;color:#656e5f;">a.n. ${g.accountName}</div>
       </div>`
     )
     .join("");
@@ -140,7 +162,7 @@
       <button class="copy-btn" type="button" data-copy="${cfg.shippingGift.address}" data-label="Alamat">Copy</button>
     </div>
     <div style="font-size:12.5px;"><strong>${cfg.shippingGift.recipient}</strong> (${cfg.shippingGift.phone})</div>
-    <div style="font-size:12px;color:#735d49;margin-top:4px;">${cfg.shippingGift.address}</div>
+    <div style="font-size:12px;color:#656e5f;margin-top:4px;">${cfg.shippingGift.address}</div>
   `;
 
   $("giftBtn").addEventListener("click", () => $("giftDrawer").classList.toggle("open"));
@@ -153,7 +175,7 @@
     $("saveDateSection").scrollIntoView({ behavior: "smooth" });
   });
 
-  // Audio & Opening Trigger
+  // Audio & Trigger Opening 5-Beat
   const audio = $("bgAudio");
   const musicBtn = $("musicBtn");
   if (cfg.audioUrl) audio.src = cfg.audioUrl;
@@ -169,7 +191,10 @@
   }
 
   musicBtn.addEventListener("click", () => {
-    if (!cfg.audioUrl) return;
+    if (!cfg.audioUrl) {
+      showToast("Tambahkan file music.mp3 di config.js");
+      return;
+    }
     if (playing) {
       audio.pause();
       playing = false;
@@ -180,47 +205,86 @@
     }
   });
 
+  // Menu Halaman Cepat (Paket Premium)
+  const menuBtn = $("menuBtn");
+  const navOverlay = $("navOverlay");
+  const navClose = $("navClose");
+  if (menuBtn && navOverlay) {
+    menuBtn.addEventListener("click", () => navOverlay.classList.add("open"));
+    navClose?.addEventListener("click", () => navOverlay.classList.remove("open"));
+    navOverlay.addEventListener("click", (e) => {
+      if (e.target === navOverlay) navOverlay.classList.remove("open");
+    });
+    navOverlay.querySelectorAll("a[href^='#']").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute("href"));
+        navOverlay.classList.remove("open");
+        if (target) target.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+  }
+
   $("openBtn").addEventListener("click", () => {
     $("cover").classList.add("opened");
     document.body.classList.remove("locked");
     $("heroStage").classList.add("play");
     musicBtn.classList.add("visible");
+    if (menuBtn) menuBtn.classList.add("visible");
     window.scrollTo({ top: 0, behavior: "instant" });
     playMusic();
   });
 
-  // Parallax Scroll halus 3 layer hero
+  // Parallax Scroll Halus (bekerja pada wrapper agar tidak bentrok dengan keyframe CSS)
   const heroWraps = Array.from(document.querySelectorAll("#heroStage .parallax-wrap"));
+  const bandShadows = Array.from(document.querySelectorAll(".band-shadow[data-pdepth]"));
   let tick = false;
   window.addEventListener("scroll", () => {
     if (tick) return;
     tick = true;
     requestAnimationFrame(() => {
       const y = window.scrollY;
-      if (y < window.innerHeight * 1.2) {
+      const vh = window.innerHeight;
+      if (y < vh * 1.3) {
         heroWraps.forEach((el) => {
           const d = parseFloat(el.dataset.depth || "0.2");
           el.style.transform = `translate3d(0, ${y * d}px, 0)`;
         });
       }
+      bandShadows.forEach((el) => {
+        const rect = el.parentElement.getBoundingClientRect();
+        if (rect.bottom > 0 && rect.top < vh) {
+          const d = parseFloat(el.dataset.pdepth || "0.06");
+          const offset = (rect.top - vh * 0.5) * d;
+          el.style.transform = `translate3d(0, ${offset}px, 0) scale(1.06)`;
+        }
+      });
       tick = false;
     });
   }, { passive: true });
 
-  // Pause/Resume animasi offscreen untuk performa ringan Android
+  // Pause/Resume animasi per halaman agar ringan di HP Android
   const bandIO = new IntersectionObserver(
-    (entries) => entries.forEach((en) => en.target.classList.toggle("is-visible", en.isIntersecting)),
-    { threshold: 0.01, rootMargin: "100px 0px" }
+    (entries) => {
+      entries.forEach((en) => {
+        en.target.classList.toggle("is-visible", en.isIntersecting);
+      });
+    },
+    { threshold: 0.01, rootMargin: "120px 0px" }
   );
   document.querySelectorAll(".band").forEach((b) => bandIO.observe(b));
 
   const heroIO = new IntersectionObserver(
-    (entries) => entries.forEach((en) => en.target.classList.toggle("offscreen", !en.isIntersecting)),
+    (entries) => {
+      entries.forEach((en) => {
+        en.target.classList.toggle("offscreen", !en.isIntersecting);
+      });
+    },
     { threshold: 0.01 }
   );
   heroIO.observe($("heroStage"));
 
-  // Scroll Reveal
+  // Staggered Scroll Reveal (seluruh kartu, bingkai foto & 10 galeri)
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((en) => {
@@ -246,9 +310,8 @@
   cdTick();
   setInterval(cdTick, 1000);
 
-  // RSVP & Ucapan (demoMode: true = simulasi lokal, false = SheetDB real-time)
-  const STORE = "zar_standar_tema02_wishes_v2";
-  const isDemo = Boolean(cfg.demoMode);
+  // RSVP & Ucapan (SheetDB terintegrasi)
+  const STORE = "zar_premium_tema02_wishes_v2";
   let wishes = [];
   try {
     const s = JSON.parse(localStorage.getItem(STORE) || "null");
@@ -277,6 +340,7 @@
   }
   renderWishes();
 
+  const isDemo = Boolean(cfg.demoMode);
   if (!isDemo && cfg.rsvpEndpoint) {
     fetch(cfg.rsvpEndpoint)
       .then((r) => r.json())
